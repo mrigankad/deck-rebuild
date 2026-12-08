@@ -1,0 +1,15 @@
+[slide 1]
+Quarterly reliability review
+Prepared for the operations board
+notes: Open with the outage count, then move to the trend.
+[slide 2]
+Incidents: 41 to 17 in two quarters
+Mean time to repair down 38%
+The on-call rota change is the main driver of both results, and the team expects the gains to hold as the rota settles across every region in the coming months, with the weekly review continuing to track each incident against its root cause, its owner and its closure date so that nothing slips between reviews.
+[slide 3]
+Monitoring spend: 1.2M -- flat year on year
+Three vendors replaced by one platform
+notes: Savings are per year.
+[slide 4]
+Pilot alerting in two regions by March
+Budget request: 300k

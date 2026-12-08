@@ -1,0 +1,17 @@
+[slide 1]
+Quarterly reliability review
+Prepared for the operations board
+notes: Open with the outage count, then move to the trend.
+[slide 2]
+Incidents fell from 41 to 17 in the last two quarters.
+Mean time to repair dropped 38 percent after the on-call rota change.
+The rota change cut weekend pages by 60 percent.
+notes: The rota change is on the next slide.
+[slide 3]
+Monitoring spend rose to 1.2M in the same period.
+Three vendors were replaced with one platform, saving 240k per year.
+notes: The saving is the sum of the three vendor contracts.
+[slide 4]
+Next step: pilot the new alerting in two regions by March.
+The board is asked to approve a budget of 300k.
+notes: Close on the budget ask and the March date.
